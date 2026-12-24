@@ -1,0 +1,6 @@
+[submodule "auth"]
+	path = auth
+	url = ../mfeb-auth.git
+[submodule "checkout"]
+	path = checkout
+	url = ../mfeb-checkout.git
